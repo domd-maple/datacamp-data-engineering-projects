@@ -1,51 +1,47 @@
-
 # DataCamp Data Engineering Projects
 
-A collection of hands-on data engineering projects completed through DataCamp.  
+A collection of hands-on data engineering projects completed through DataCamp.
 These projects demonstrate practical work with Python, SQL, data cleaning,
-transformation, and data-pipeline concepts.
+data transformation, data validation, and foundational ETL/ELT concepts.
 
-
-## Skills demonstrated
+## Skills Demonstrated
 
 - Python
 - SQL
+- pandas
 - Data cleaning and transformation
 - ETL / ELT concepts
 - Relational databases
-- Data validation and analysis
+- Data validation
+- Data analysis
 - Git and GitHub
-The course includes skills to efficiently ingest, clean, manage data, and schedule and monitor pipelines
+- Data-ingestion and pipeline-monitoring concepts
 
 ## Projects
 
-| Project | Focus | Skills / Tools | Folder |
-|---|---|---|---|
-| [Audible](./Audible) | [Clean up Audible audiobooks data] | [Python, pandas, etc.] | `Audible Workspace` |
-| [Bank Marketing](./BankMarketing) | [Clean Bank Marketing Data] | [Python, Pandas DataFrames] | `Bank Marketing Workspace` |
-| [Code Review](./CodeReview) | [Code Review for Python Best Practices] | [Python, Pytest] | `Code Review Workspace` |
-| [Walmart](./Walmart) | [Data Analysis and Manipulation to improve ecommerce sales during Public Holidays] | [Python] | `Walmart Workspace` |
+| Project | Focus | Skills / Tools |
+|---|---|---|
+| [Audible Audiobook Data Cleaning](./audible-audiobook-data-cleaning) | Cleaned and prepared Audible audiobook data for analysis. | Python, pandas |
+| [Bank Marketing Data Cleaning](./bank-marketing-data-cleaning) | Cleaned and transformed bank marketing data into a more analysis-ready dataset. | Python, pandas, DataFrames |
+| [Python Code Review](./python-code-review) | Reviewed Python code for quality, correctness, and maintainability using testing best practices. | Python, pytest |
+| [Walmart Holiday Sales Analysis](./walmart-holiday-sales-analysis) | Analyzed and manipulated e-commerce sales data to explore public-holiday sales patterns. | Python, pandas |
 
-
-
-## Repository structure
+## Repository Structure
 
 ```text
-DataCamp-Data-Engineering-Projects/
-├── Audible Workspace/
-├── Bank Marketing Workspace/
-├── Code Review Workspace/
-└── Walmart Workspace/
+datacamp-data-engineering-projects/
+├── audible-audiobook-data-cleaning/
+├── bank-marketing-data-cleaning/
+├── python-code-review/
+└── walmart-holiday-sales-analysis/
 ```
 
 ## Notes
 
 These projects were completed as part of DataCamp coursework and are shared
-as learning portfolio work. Each folder contains the project files and,
-where applicable, project-specific documentation.
+as learning portfolio work. Each project folder contains the associated
+notebooks, data, and project-specific documentation where applicable.
 
 ## Contact
 
 GitHub: [@domd-maple](https://github.com/domd-maple)
-
-
