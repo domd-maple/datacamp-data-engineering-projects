@@ -21,19 +21,32 @@ data transformation, data validation, and foundational ETL/ELT concepts.
 
 | Project | Focus | Skills / Tools |
 |---|---|---|
-| [Audible Audiobook Data Cleaning](./audible-audiobook-data-cleaning) | Cleaned and prepared Audible audiobook data for analysis. | Python, pandas |
-| [Bank Marketing Data Cleaning](./bank-marketing-data-cleaning) | Cleaned and transformed bank marketing data into a more analysis-ready dataset. | Python, pandas, DataFrames |
-| [Python Code Review](./python-code-review) | Reviewed Python code for quality, correctness, and maintainability using testing best practices. | Python, pytest |
-| [Walmart Holiday Sales Analysis](./walmart-holiday-sales-analysis) | Analyzed and manipulated e-commerce sales data to explore public-holiday sales patterns. | Python, pandas |
+| [Audible Audiobook Data Cleaning](./audible-audiobook-data-cleaning) | Parsed, typed and de-duplicated 87K audiobook records into an analysis-ready dataset. | Python, pandas, regex |
+| [Bank Marketing Data Cleaning](./bank-marketing-data-cleaning) | Split a flat 41K-row campaign export into three typed tables ready for a PostgreSQL database. | Python, pandas |
+| [Python Code Review](./python-code-review) | Refactored a data workflow for PEP 8 and DRY, fixed error handling, and repaired a failing unit test. | Python, pytest, seaborn |
+| [Walmart Retail ETL Pipeline](./walmart-holiday-sales-analysis) | Built a modular extract, transform, load and validate pipeline that joins PostgreSQL and Parquet sources and aggregates holiday-season sales. | Python, SQL, pandas, Parquet |
+
+## Getting Started
+
+```bash
+git clone https://github.com/domd-maple/datacamp-data-engineering-projects.git
+cd datacamp-data-engineering-projects
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Each project folder has its own README covering the problem, approach, results and how to run it.
 
 ## Repository Structure
 
 ```text
 datacamp-data-engineering-projects/
-├── audible-audiobook-data-cleaning/
-├── bank-marketing-data-cleaning/
-├── python-code-review/
-└── walmart-holiday-sales-analysis/
+├── audible-audiobook-data-cleaning/   # notebook.ipynb, data/, README.md
+├── bank-marketing-data-cleaning/      # notebook.ipynb, input + output CSVs
+├── python-code-review/                # notebook.ipynb, data/, pytest tests
+├── walmart-holiday-sales-analysis/    # ETL notebook, Parquet input, outputs
+├── requirements.txt
+└── README.md
 ```
 
 ## Notes
